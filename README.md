@@ -85,3 +85,25 @@ Point Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client at:
 - **Which storefronts are supported?** Any two-letter ISO country code supported by Apple App Store (`us`, `gb`, `de`, `jp`, `fr`, `ca`, etc.).
 - **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/apple-app-store-aso-reviews-intel](https://www.agensi.io/skills/apple-app-store-aso-reviews-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
+
+## Self-Hosted & Local stdio Mode (Glama / Claude Desktop / Cursor)
+
+Running without Apify runtime environment variables automatically starts standard MCP `stdio` transport:
+
+```json
+{
+  "mcpServers": {
+    "apple-app-store-aso-reviews-mcp": {
+      "command": "node",
+      "args": ["dist/src/main.js", "--stdio"]
+    }
+  }
+}
+```
+
+Or run via Docker directly over `stdio` or standalone HTTP (`--http`, `PORT=8080`):
+
+```bash
+docker build -t caliberfoundry/apple-app-store-aso-reviews-mcp .
+docker run -i --rm caliberfoundry/apple-app-store-aso-reviews-mcp
+```
