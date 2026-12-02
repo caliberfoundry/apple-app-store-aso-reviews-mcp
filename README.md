@@ -1,6 +1,7 @@
 # Apple App Store Reviews Scraper & ASO Keyword Ranker (MCP)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-apple-app-store-aso-reviews-mcp-upq4vx?v=dfdd18696fba71f8d29b42b916b97363)](https://m8ven.ai/mcp/caliberfoundry/apple-app-store-aso-reviews-mcp?s=readme)
+[![caliberfoundry/apple-app-store-aso-reviews-mcp MCP server](https://glama.ai/mcp/servers/caliberfoundry/apple-app-store-aso-reviews-mcp/badges/score.svg)](https://glama.ai/mcp/servers/caliberfoundry/apple-app-store-aso-reviews-mcp)
 
 Apple App Store Reviews Scraper, iOS ASO Keyword Rank & Metadata Extractor. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and RFC 6890 SSRF protection.
 
