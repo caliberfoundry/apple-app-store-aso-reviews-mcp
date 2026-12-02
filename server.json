@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.caliberfoundry/apple-app-store-aso-reviews-mcp",
+  "title": "Apple App Store ASO & Reviews Intel",
+  "description": "Apple App Store ASO rankings, app metadata & verified user reviews via iTunes API.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/caliberfoundry/apple-app-store-aso-reviews-mcp",
+  "repository": {
+    "url": "https://github.com/caliberfoundry/apple-app-store-aso-reviews-mcp",
+    "source": "github",
+    "id": "1480563070"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://caliberfoundry--apple-app-store-aso-reviews-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token prefixed with Bearer (e.g. Bearer apify_api_...)",
+          "value": "Bearer {apify_api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_api_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

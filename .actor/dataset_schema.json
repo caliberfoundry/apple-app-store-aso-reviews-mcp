@@ -1,0 +1,67 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "recordType": { "type": "string" },
+      "country": { "type": "string" },
+      "keyword": { "type": ["string", "null"] },
+      "rank": { "type": ["integer", "null"] },
+      "appId": { "type": "string" },
+      "appName": { "type": ["string", "null"] },
+      "developer": { "type": ["string", "null"] },
+      "bundleId": { "type": ["string", "null"] },
+      "category": { "type": ["string", "null"] },
+      "price": { "type": ["number", "null"] },
+      "currency": { "type": ["string", "null"] },
+      "averageRating": { "type": ["number", "null"] },
+      "ratingCount": { "type": ["integer", "null"] },
+      "version": { "type": ["string", "null"] },
+      "reviewId": { "type": ["string", "null"] },
+      "reviewRating": { "type": ["integer", "null"] },
+      "reviewTitle": { "type": ["string", "null"] },
+      "reviewContent": { "type": ["string", "null"] },
+      "reviewAuthor": { "type": ["string", "null"] },
+      "updatedAt": { "type": ["string", "null"] },
+      "appUrl": { "type": ["string", "null"] }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "App Store ASO & Reviews Overview",
+      "transformation": {
+        "fields": [
+          "recordType",
+          "keyword",
+          "rank",
+          "appName",
+          "developer",
+          "category",
+          "price",
+          "averageRating",
+          "ratingCount",
+          "reviewRating",
+          "reviewTitle",
+          "appUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "recordType": { "label": "Type", "format": "text" },
+          "keyword": { "label": "Keyword", "format": "text" },
+          "rank": { "label": "ASO Rank", "format": "number" },
+          "appName": { "label": "App", "format": "text" },
+          "developer": { "label": "Publisher", "format": "text" },
+          "category": { "label": "Category", "format": "text" },
+          "price": { "label": "Price", "format": "number" },
+          "averageRating": { "label": "Avg Rating", "format": "number" },
+          "ratingCount": { "label": "Ratings", "format": "number" },
+          "reviewRating": { "label": "Review Stars", "format": "number" },
+          "reviewTitle": { "label": "Review Title", "format": "text" },
+          "appUrl": { "label": "App Store URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

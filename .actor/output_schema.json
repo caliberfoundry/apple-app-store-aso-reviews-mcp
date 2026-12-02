@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Apple App Store ASO & Reviews Results",
+  "properties": {
+    "asoData": {
+      "type": "string",
+      "title": "App Store Apps & Reviews Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

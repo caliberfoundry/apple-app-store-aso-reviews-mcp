@@ -1,0 +1,20 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "minimalMaxTotalChargeUsd": 0.01,
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "app-analyzed": {
+        "eventTitle": "App Store Listing & ASO Rank Analyzed",
+        "eventDescription": "Charged once per App Store app ranked via Search or Lookup API.",
+        "eventPriceUsd": 0.002,
+        "isPrimary": true
+      },
+      "review-extracted": {
+        "eventTitle": "Verified App Store Customer Review Extracted",
+        "eventDescription": "Charged once per recent customer review extracted with rating and app version.",
+        "eventPriceUsd": 0.0005,
+        "isPrimary": false
+      }
+    }
+  }
+}

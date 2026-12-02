@@ -1,0 +1,57 @@
+{
+  "title": "Apple App Store ASO & Reviews Intel Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "ASO Search Keywords",
+      "type": "array",
+      "description": "App Store search keywords to rank apps in search order (for example notion, habit tracker, invoice).",
+      "editor": "stringList",
+      "default": ["notion"],
+      "prefill": ["notion"]
+    },
+    "appIds": {
+      "title": "Apple App Store Track IDs",
+      "type": "array",
+      "description": "Specific numeric App Store track IDs (e.g. 1232780281 for Notion, 389801252 for Instagram).",
+      "editor": "stringList",
+      "default": ["1232780281"],
+      "prefill": ["1232780281"]
+    },
+    "country": {
+      "title": "Storefront Country Code",
+      "type": "string",
+      "description": "Two-letter ISO storefront code (us, gb, de, fr, jp, tr, ca, au).",
+      "editor": "textfield",
+      "default": "us",
+      "prefill": "us"
+    },
+    "maxAppsPerKeyword": {
+      "title": "Max Apps Per Keyword",
+      "type": "integer",
+      "description": "Maximum ranked apps to extract per keyword search (up to 50).",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 0,
+      "maximum": 50
+    },
+    "maxReviewsPerApp": {
+      "title": "Max Customer Reviews Per App",
+      "type": "integer",
+      "description": "Maximum recent customer reviews to pull via RSS JSON per app (set 0 to skip reviews).",
+      "default": 15,
+      "prefill": 15,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "timeoutMs": {
+      "title": "HTTP Request Timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per Apple iTunes API request in milliseconds.",
+      "default": 10000,
+      "minimum": 1000,
+      "maximum": 30000
+    }
+  }
+}

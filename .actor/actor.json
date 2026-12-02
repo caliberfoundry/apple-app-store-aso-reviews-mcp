@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "apple-app-store-aso-reviews-mcp",
+  "title": "Apple App Store ASO, Keyword Rank & Reviews Intel",
+  "description": "Zero-browser Apple App Store intelligence: extracts ASO keyword rankings, app metadata, version ratings, and customer reviews via official iTunes Search/Lookup/RSS APIs with Standby /mcp support.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "webServerSchema": "./web_server_schema.json",
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json",
+    "keyValueStore": "./key_value_store_schema.json"
+  }
+}

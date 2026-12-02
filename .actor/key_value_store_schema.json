@@ -1,0 +1,22 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "App Store ASO & Reviews Key-Value Store",
+  "description": "Stores batch extraction summary across ASO apps and customer reviews.",
+  "collections": {
+    "summary": {
+      "title": "Run Summary",
+      "description": "App Store ASO & reviews execution summary.",
+      "key": "SUMMARY",
+      "contentTypes": ["application/json"],
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "appsAnalyzed": { "type": "integer" },
+          "reviewsExtracted": { "type": "integer" },
+          "stoppedByBudget": { "type": "boolean" }
+        },
+        "required": ["appsAnalyzed", "reviewsExtracted", "stoppedByBudget"]
+      }
+    }
+  }
+}
