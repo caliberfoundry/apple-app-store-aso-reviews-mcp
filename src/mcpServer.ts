@@ -19,7 +19,7 @@ export function createAppStoreMcpServer(options?: McpServerOptions): McpServer {
     'search_app_store_aso',
     {
       title: 'Search App Store ASO Rankings',
-      description: 'Searches Apple App Store by keyword and storefront, returning ranked ASO positions, ratings, bundle IDs, and prices.',
+      description: 'Use for App Store Optimization (ASO) keyword research or finding iOS app IDs. Returns ranked search positions (1..N), developer, category, price, average rating, rating count, and current version for any country storefront.',
       inputSchema: {
         keyword: z.string().min(1).describe('ASO search query (e.g. notion, invoice tracker).'),
         country: z.string().length(2).optional().default('us').describe('Two-letter storefront country code.'),
@@ -49,7 +49,7 @@ export function createAppStoreMcpServer(options?: McpServerOptions): McpServer {
     'extract_app_reviews',
     {
       title: 'Extract App Store Customer Reviews & Rating Breakdown',
-      description: 'Extracts recent customer reviews and star distribution (1-5) for any Apple App Store app track ID.',
+      description: 'Use when mining iOS user reviews and bug/feature sentiment. Given any numeric Apple App Store appId, returns app metadata, recent customer reviews, and exact 1-to-5 star breakdown.',
       inputSchema: {
         appId: z.string().min(3).describe('Numeric Apple App Store app ID (e.g. 1232780281).'),
         country: z.string().length(2).optional().default('us').describe('Two-letter storefront country code.'),

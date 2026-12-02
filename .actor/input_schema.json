@@ -6,23 +6,31 @@
     "keywords": {
       "title": "ASO Search Keywords",
       "type": "array",
-      "description": "App Store search keywords to rank apps in search order (for example notion, habit tracker, invoice).",
+      "description": "App Store search queries for ASO keyword ranking (e.g. [\"notion\", \"ai notes\", \"invoice\"]).",
       "editor": "stringList",
-      "default": ["notion"],
-      "prefill": ["notion"]
+      "default": [
+        "notion"
+      ],
+      "prefill": [
+        "notion"
+      ]
     },
     "appIds": {
       "title": "Apple App Store Track IDs",
       "type": "array",
-      "description": "Specific numeric App Store track IDs (e.g. 1232780281 for Notion, 389801252 for Instagram).",
+      "description": "Exact numeric Apple App Store track IDs to lookup and extract reviews from (e.g. [\"1232780281\"]).",
       "editor": "stringList",
-      "default": ["1232780281"],
-      "prefill": ["1232780281"]
+      "default": [
+        "1232780281"
+      ],
+      "prefill": [
+        "1232780281"
+      ]
     },
     "country": {
       "title": "Storefront Country Code",
       "type": "string",
-      "description": "Two-letter ISO storefront code (us, gb, de, fr, jp, tr, ca, au).",
+      "description": "Two-letter ISO App Store storefront country code (us, gb, de, jp, ca).",
       "editor": "textfield",
       "default": "us",
       "prefill": "us"
@@ -30,7 +38,7 @@
     "maxAppsPerKeyword": {
       "title": "Max Apps Per Keyword",
       "type": "integer",
-      "description": "Maximum ranked apps to extract per keyword search (up to 50).",
+      "description": "Max ranked apps to return per keyword search (0-50).",
       "default": 10,
       "prefill": 10,
       "minimum": 0,
@@ -39,7 +47,7 @@
     "maxReviewsPerApp": {
       "title": "Max Customer Reviews Per App",
       "type": "integer",
-      "description": "Maximum recent customer reviews to pull via RSS JSON per app (set 0 to skip reviews).",
+      "description": "Max customer reviews to extract per app ID (0-100).",
       "default": 15,
       "prefill": 15,
       "minimum": 0,
@@ -48,7 +56,7 @@
     "timeoutMs": {
       "title": "HTTP Request Timeout (ms)",
       "type": "integer",
-      "description": "Timeout per Apple iTunes API request in milliseconds.",
+      "description": "Per-request timeout to Apple iTunes API in milliseconds.",
       "default": 10000,
       "minimum": 1000,
       "maximum": 30000

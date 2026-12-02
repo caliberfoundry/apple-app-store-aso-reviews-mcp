@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "apple-app-store-aso-reviews-mcp",
-  "title": "Apple App Store ASO, Keyword Rank & Reviews Intel",
-  "description": "Zero-browser Apple App Store intelligence: extracts ASO keyword rankings, app metadata, version ratings, and customer reviews via official iTunes Search/Lookup/RSS APIs with Standby /mcp support.",
+  "title": "Apple App Store Reviews Scraper & ASO Keyword Ranker (MCP)",
+  "description": "Scrape Apple App Store keyword search rankings, app metadata, version scores, 1-to-5 star breakdowns, and paginated iOS customer reviews via official iTunes Search, Lookup, and RSS feeds. Zero headless browser, Standby /mcp.",
   "version": "1.0",
   "buildTag": "latest",
   "usesStandbyMode": true,
